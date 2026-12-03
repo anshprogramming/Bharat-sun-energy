@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073b78">
+  <meta name="description" content="Get a solar consultation from Bharat Sun Energy Solution, Dhampur.">
+  <title>Bharat Sun Energy Solution | Go Solar, Go Green</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Bharat Sun Energy Solution home">
+      <span class="sun">☀</span>
+      <span><b>BHARAT SUN</b><strong>ENERGY SOLUTION</strong><small>Clean Energy · Brighter Future</small></span>
+    </a>
+    <a class="call-link" href="tel:+919411429147">Call: 94114 29147</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GO SOLAR · GO GREEN</p>
+        <h1>Make the switch to solar energy.</h1>
+        <p class="subhead">Explore a rooftop solar solution for your home or business with Bharat Sun Energy Solution.</p>
+        <ul class="benefits">
+          <li>☀ Solar solutions for homes and businesses</li>
+          <li>✓ Consultation and installation support</li>
+          <li>♻ A cleaner, brighter energy future</li>
+        </ul>
+        <a class="cta" href="#lead-form">Get a Free Consultation <span>→</span></a>
+        <p class="fineprint">Share your details and our team can contact you about your solar enquiry.</p>
+      </div>
+      <div class="hero-image">
+        <img src="assets/solar-banner.png" alt="Solar panels on a modern home">
+        
+      </div>
+    </section>
+
+    <section class="form-section" id="lead-form">
+      <div class="form-intro">
+        <p class="eyebrow">TAKE THE FIRST STEP</p>
+        <h2>Request a solar consultation</h2>
+        <p>Enter your contact details. Fields marked * are required.</p>
+        <div class="contact-card">
+          <b>Bharat Sun Energy Solution</b>
+          <span>New Dhampur City Colony, Dhampur (Bijnor)</span>
+          <a href="tel:+919411429147">+91 94114 29147 · Rajnish Chauhan</a>
+        </div>
+      </div>
+
+      <form id="leadForm" class="lead-form">
+        <label for="fullName">Full name *</label>
+        <input id="fullName" name="name" autocomplete="name" placeholder="Enter your full name" required maxlength="100">
+
+        <label for="phone">Mobile number *</label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel"
+               placeholder="10-digit mobile number" pattern="[6-9][0-9]{9}" minlength="10" maxlength="10" required>
+        <small class="hint">Enter a valid 10-digit Indian mobile number.</small>
+
+        <label for="email">Gmail address *</label>
+        <input id="email" name="email" type="email" autocomplete="email"
+               placeholder="yourname@gmail.com" required maxlength="150">
+        <small class="hint">Please use a Gmail address.</small>
+
+        <label for="location">Your location *</label>
+        <input id="location" name="location" autocomplete="street-address"
+               placeholder="City / District / PIN code" required maxlength="200">
+
+        <label class="consent">
+          <input type="checkbox" id="consent" required>
+          <span>I agree that Bharat Sun Energy Solution may contact me about this solar enquiry. *</span>
+        </label>
+
+        <button id="submitBtn" type="submit">Submit Enquiry <span>→</span></button>
+        <p id="formStatus" class="status" role="status" aria-live="polite"></p>
+        <p class="privacy">Your details are intended only for responding to this enquiry. Do not submit passwords, OTPs, or payment details.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <b>BHARAT SUN ENERGY SOLUTION</b>
+    <span>Clean Energy · Brighter Future</span>
+    <small>Dhampur, Bijnor · <a href="tel:+919411429147">94114 29147</a></small>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
